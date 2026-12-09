@@ -1,0 +1,255 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="980" viewBox="0 0 1800 980">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#20272E;font-variant-numeric:tabular-nums}</style>
+<text x="900.00" y="35.00" text-anchor="middle" dominant-baseline="middle" style="font-size:27px;font-weight:700;fill:#20272E">Sex differences in estrogen-related plasma biomarkers</text>
+<text x="900.00" y="66.00" text-anchor="middle" dominant-baseline="middle" style="font-size:15px;font-weight:400;fill:#64717B">Control, coronary artery disease (CAD) and coronary microvascular dysfunction (CMD)</text>
+<text x="900.00" y="96.00" text-anchor="middle" dominant-baseline="middle" style="font-size:15px;font-weight:400;fill:#64717B">Positive scaled β = higher circulating protein abundance in females; negative scaled β = higher abundance in males</text>
+<rect x="30" y="137" width="568" height="619" rx="10" fill="#FFFFFF" stroke="#D6DEE3" stroke-width="1.4"/>
+<text x="314.00" y="163.00" text-anchor="middle" dominant-baseline="middle" style="font-size:20px;font-weight:700;fill:#20272E">Control</text>
+<text x="314.00" y="190.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#64717B">N=44  ·  Men 17 (38.6%)  ·  Women 27 (61.4%)</text>
+<text x="98.50" y="222.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:700;fill:#64717B">PROTEIN</text>
+<text x="435.00" y="222.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:700;fill:#64717B">scaled β</text>
+<text x="492.00" y="222.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:700;fill:#64717B">p</text>
+<text x="550.00" y="222.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:700;fill:#64717B">FDR q</text>
+<rect x="167" y="244" width="110.0" height="382" rx="0" fill="#F0F6FB" stroke="none" stroke-width="1"/>
+<rect x="277.0" y="244" width="110.0" height="382" rx="0" fill="#FDF3EF" stroke="none" stroke-width="1"/>
+<line x1="167.00" y1="244.00" x2="167.00" y2="626.00" stroke="#DDE3E7" stroke-width="1"/>
+<text x="167.00" y="647.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#64717B">-2</text>
+<line x1="222.00" y1="244.00" x2="222.00" y2="626.00" stroke="#DDE3E7" stroke-width="1"/>
+<text x="222.00" y="647.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#64717B">-1</text>
+<line x1="277.00" y1="244.00" x2="277.00" y2="626.00" stroke="#9AA5AD" stroke-width="1.6"/>
+<text x="277.00" y="647.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#64717B">0</text>
+<line x1="332.00" y1="244.00" x2="332.00" y2="626.00" stroke="#DDE3E7" stroke-width="1"/>
+<text x="332.00" y="647.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#64717B">+1</text>
+<line x1="387.00" y1="244.00" x2="387.00" y2="626.00" stroke="#DDE3E7" stroke-width="1"/>
+<text x="387.00" y="647.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#64717B">+2</text>
+<line x1="42.00" y1="321.00" x2="586.00" y2="321.00" stroke="#E7EBEE" stroke-width="1"/>
+<text x="98.50" y="286.00" text-anchor="middle" dominant-baseline="middle" style="font-size:15px;font-weight:700;fill:#20272E">ERα</text>
+<text x="98.50" y="303.00" text-anchor="middle" dominant-baseline="middle" style="font-size:9px;font-weight:400;fill:#64717B">Estrogen receptor alpha</text>
+<line x1="241.35" y1="292.00" x2="274.23" y2="292.00" stroke="#2877B5" stroke-width="3.2"/>
+<line x1="241.35" y1="288.00" x2="241.35" y2="296.00" stroke="#2877B5" stroke-width="1.4"/>
+<line x1="274.23" y1="288.00" x2="274.23" y2="296.00" stroke="#2877B5" stroke-width="1.4"/>
+<circle cx="257.79" cy="292.00" r="5.2" fill="#FFFFFF" stroke="#2877B5" stroke-width="2"/>
+<text x="435.00" y="292.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">-0.349</text>
+<text x="492.00" y="292.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.2506</text>
+<text x="550.00" y="292.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.667</text>
+<line x1="42.00" y1="381.00" x2="586.00" y2="381.00" stroke="#E7EBEE" stroke-width="1"/>
+<text x="98.50" y="346.00" text-anchor="middle" dominant-baseline="middle" style="font-size:15px;font-weight:700;fill:#20272E">SHBG</text>
+<text x="98.50" y="363.00" text-anchor="middle" dominant-baseline="middle" style="font-size:9px;font-weight:400;fill:#64717B">Sex hormone-binding</text>
+<text x="98.50" y="373.00" text-anchor="middle" dominant-baseline="middle" style="font-size:9px;font-weight:400;fill:#64717B">globulin</text>
+<line x1="298.72" y1="352.00" x2="331.74" y2="352.00" stroke="#E85D2A" stroke-width="3.2"/>
+<line x1="298.72" y1="348.00" x2="298.72" y2="356.00" stroke="#E85D2A" stroke-width="1.4"/>
+<line x1="331.74" y1="348.00" x2="331.74" y2="356.00" stroke="#E85D2A" stroke-width="1.4"/>
+<circle cx="315.23" cy="352.00" r="5.2" fill="#E85D2A" stroke="#E85D2A" stroke-width="2"/>
+<text x="435.00" y="352.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">+0.695</text>
+<text x="492.00" y="352.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.02656*</text>
+<text x="550.00" y="352.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.527</text>
+<line x1="42.00" y1="441.00" x2="586.00" y2="441.00" stroke="#E7EBEE" stroke-width="1"/>
+<text x="98.50" y="406.00" text-anchor="middle" dominant-baseline="middle" style="font-size:15px;font-weight:700;fill:#20272E">COMT</text>
+<text x="98.50" y="423.00" text-anchor="middle" dominant-baseline="middle" style="font-size:9px;font-weight:400;fill:#64717B">Catechol-O-methyl</text>
+<text x="98.50" y="433.00" text-anchor="middle" dominant-baseline="middle" style="font-size:9px;font-weight:400;fill:#64717B">transferase</text>
+<line x1="273.65" y1="412.00" x2="314.41" y2="412.00" stroke="#E85D2A" stroke-width="3.2"/>
+<line x1="273.65" y1="408.00" x2="273.65" y2="416.00" stroke="#E85D2A" stroke-width="1.4"/>
+<line x1="314.41" y1="408.00" x2="314.41" y2="416.00" stroke="#E85D2A" stroke-width="1.4"/>
+<circle cx="294.03" cy="412.00" r="5.2" fill="#FFFFFF" stroke="#E85D2A" stroke-width="2"/>
+<text x="435.00" y="412.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">+0.310</text>
+<text x="492.00" y="412.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.4089</text>
+<text x="550.00" y="412.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.751</text>
+<line x1="42.00" y1="501.00" x2="586.00" y2="501.00" stroke="#E7EBEE" stroke-width="1"/>
+<text x="98.50" y="466.00" text-anchor="middle" dominant-baseline="middle" style="font-size:15px;font-weight:700;fill:#20272E">SULT1A1</text>
+<text x="98.50" y="483.00" text-anchor="middle" dominant-baseline="middle" style="font-size:9px;font-weight:400;fill:#64717B">Sulfotransferase 1A1</text>
+<line x1="278.42" y1="472.00" x2="318.11" y2="472.00" stroke="#E85D2A" stroke-width="3.2"/>
+<line x1="278.42" y1="468.00" x2="278.42" y2="476.00" stroke="#E85D2A" stroke-width="1.4"/>
+<line x1="318.11" y1="468.00" x2="318.11" y2="476.00" stroke="#E85D2A" stroke-width="1.4"/>
+<circle cx="298.26" cy="472.00" r="5.2" fill="#FFFFFF" stroke="#E85D2A" stroke-width="2"/>
+<text x="435.00" y="472.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">+0.387</text>
+<text x="492.00" y="472.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.2913</text>
+<text x="550.00" y="472.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.693</text>
+<line x1="42.00" y1="561.00" x2="586.00" y2="561.00" stroke="#E7EBEE" stroke-width="1"/>
+<text x="98.50" y="526.00" text-anchor="middle" dominant-baseline="middle" style="font-size:15px;font-weight:700;fill:#20272E">17βHSD3</text>
+<text x="98.50" y="543.00" text-anchor="middle" dominant-baseline="middle" style="font-size:9px;font-weight:400;fill:#64717B">17β-hydroxysteroid</text>
+<text x="98.50" y="553.00" text-anchor="middle" dominant-baseline="middle" style="font-size:9px;font-weight:400;fill:#64717B">dehydrogenase type 3</text>
+<line x1="237.67" y1="532.00" x2="274.70" y2="532.00" stroke="#2877B5" stroke-width="3.2"/>
+<line x1="237.67" y1="528.00" x2="237.67" y2="536.00" stroke="#2877B5" stroke-width="1.4"/>
+<line x1="274.70" y1="528.00" x2="274.70" y2="536.00" stroke="#2877B5" stroke-width="1.4"/>
+<circle cx="256.19" cy="532.00" r="5.2" fill="#FFFFFF" stroke="#2877B5" stroke-width="2"/>
+<text x="435.00" y="532.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">-0.378</text>
+<text x="492.00" y="532.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.2687</text>
+<text x="550.00" y="532.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.677</text>
+<text x="98.50" y="586.00" text-anchor="middle" dominant-baseline="middle" style="font-size:15px;font-weight:700;fill:#20272E">17βHSD14</text>
+<text x="98.50" y="603.00" text-anchor="middle" dominant-baseline="middle" style="font-size:9px;font-weight:400;fill:#64717B">17β-hydroxysteroid</text>
+<text x="98.50" y="613.00" text-anchor="middle" dominant-baseline="middle" style="font-size:9px;font-weight:400;fill:#64717B">dehydrogenase type 14</text>
+<line x1="292.55" y1="592.00" x2="331.02" y2="592.00" stroke="#E85D2A" stroke-width="3.2"/>
+<line x1="292.55" y1="588.00" x2="292.55" y2="596.00" stroke="#E85D2A" stroke-width="1.4"/>
+<line x1="331.02" y1="588.00" x2="331.02" y2="596.00" stroke="#E85D2A" stroke-width="1.4"/>
+<circle cx="311.78" cy="592.00" r="5.2" fill="#FFFFFF" stroke="#E85D2A" stroke-width="2"/>
+<text x="435.00" y="592.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">+0.632</text>
+<text x="492.00" y="592.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.07919</text>
+<text x="550.00" y="592.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.628</text>
+<text x="222.00" y="670.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#2877B5">← Higher in males</text>
+<text x="332.00" y="670.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#E85D2A">Higher in females →</text>
+<text x="277.00" y="700.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#64717B">Scaled β (standardized coefficient)</text>
+<rect x="616" y="137" width="568" height="619" rx="10" fill="#FFFFFF" stroke="#D6DEE3" stroke-width="1.4"/>
+<text x="900.00" y="163.00" text-anchor="middle" dominant-baseline="middle" style="font-size:20px;font-weight:700;fill:#20272E">CAD</text>
+<text x="900.00" y="190.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#64717B">N=22  ·  Men 11 (50.0%)  ·  Women 11 (50.0%)</text>
+<text x="684.50" y="222.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:700;fill:#64717B">PROTEIN</text>
+<text x="1021.00" y="222.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:700;fill:#64717B">scaled β</text>
+<text x="1078.00" y="222.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:700;fill:#64717B">p</text>
+<text x="1136.00" y="222.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:700;fill:#64717B">FDR q</text>
+<rect x="753" y="244" width="110.0" height="382" rx="0" fill="#F0F6FB" stroke="none" stroke-width="1"/>
+<rect x="863.0" y="244" width="110.0" height="382" rx="0" fill="#FDF3EF" stroke="none" stroke-width="1"/>
+<line x1="753.00" y1="244.00" x2="753.00" y2="626.00" stroke="#DDE3E7" stroke-width="1"/>
+<text x="753.00" y="647.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#64717B">-2</text>
+<line x1="808.00" y1="244.00" x2="808.00" y2="626.00" stroke="#DDE3E7" stroke-width="1"/>
+<text x="808.00" y="647.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#64717B">-1</text>
+<line x1="863.00" y1="244.00" x2="863.00" y2="626.00" stroke="#9AA5AD" stroke-width="1.6"/>
+<text x="863.00" y="647.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#64717B">0</text>
+<line x1="918.00" y1="244.00" x2="918.00" y2="626.00" stroke="#DDE3E7" stroke-width="1"/>
+<text x="918.00" y="647.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#64717B">+1</text>
+<line x1="973.00" y1="244.00" x2="973.00" y2="626.00" stroke="#DDE3E7" stroke-width="1"/>
+<text x="973.00" y="647.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#64717B">+2</text>
+<line x1="628.00" y1="321.00" x2="1172.00" y2="321.00" stroke="#E7EBEE" stroke-width="1"/>
+<text x="684.50" y="292.00" text-anchor="middle" dominant-baseline="middle" style="font-size:15px;font-weight:700;fill:#20272E">ERα</text>
+<line x1="853.35" y1="292.00" x2="902.51" y2="292.00" stroke="#E85D2A" stroke-width="3.2"/>
+<line x1="853.35" y1="288.00" x2="853.35" y2="296.00" stroke="#E85D2A" stroke-width="1.4"/>
+<line x1="902.51" y1="288.00" x2="902.51" y2="296.00" stroke="#E85D2A" stroke-width="1.4"/>
+<circle cx="877.93" cy="292.00" r="5.2" fill="#FFFFFF" stroke="#E85D2A" stroke-width="2"/>
+<text x="1021.00" y="292.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">+0.271</text>
+<text x="1078.00" y="292.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.5541</text>
+<text x="1136.00" y="292.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.898</text>
+<line x1="628.00" y1="381.00" x2="1172.00" y2="381.00" stroke="#E7EBEE" stroke-width="1"/>
+<text x="684.50" y="352.00" text-anchor="middle" dominant-baseline="middle" style="font-size:15px;font-weight:700;fill:#20272E">SHBG</text>
+<line x1="895.64" y1="352.00" x2="935.74" y2="352.00" stroke="#E85D2A" stroke-width="3.2"/>
+<line x1="895.64" y1="348.00" x2="895.64" y2="356.00" stroke="#E85D2A" stroke-width="1.4"/>
+<line x1="935.74" y1="348.00" x2="935.74" y2="356.00" stroke="#E85D2A" stroke-width="1.4"/>
+<circle cx="915.69" cy="352.00" r="5.2" fill="#E85D2A" stroke="#E85D2A" stroke-width="2"/>
+<text x="1021.00" y="352.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">+0.958</text>
+<text x="1078.00" y="352.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.02086*</text>
+<text x="1136.00" y="352.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.391</text>
+<line x1="628.00" y1="441.00" x2="1172.00" y2="441.00" stroke="#E7EBEE" stroke-width="1"/>
+<text x="684.50" y="412.00" text-anchor="middle" dominant-baseline="middle" style="font-size:15px;font-weight:700;fill:#20272E">COMT</text>
+<line x1="822.00" y1="412.00" x2="874.70" y2="412.00" stroke="#2877B5" stroke-width="3.2"/>
+<line x1="822.00" y1="408.00" x2="822.00" y2="416.00" stroke="#2877B5" stroke-width="1.4"/>
+<line x1="874.70" y1="408.00" x2="874.70" y2="416.00" stroke="#2877B5" stroke-width="1.4"/>
+<circle cx="848.35" cy="412.00" r="5.2" fill="#FFFFFF" stroke="#2877B5" stroke-width="2"/>
+<text x="1021.00" y="412.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">-0.266</text>
+<text x="1078.00" y="412.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.5876</text>
+<text x="1136.00" y="412.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.909</text>
+<line x1="628.00" y1="501.00" x2="1172.00" y2="501.00" stroke="#E7EBEE" stroke-width="1"/>
+<text x="684.50" y="472.00" text-anchor="middle" dominant-baseline="middle" style="font-size:15px;font-weight:700;fill:#20272E">SULT1A1</text>
+<line x1="819.74" y1="472.00" x2="878.66" y2="472.00" stroke="#2877B5" stroke-width="3.2"/>
+<line x1="819.74" y1="468.00" x2="819.74" y2="476.00" stroke="#2877B5" stroke-width="1.4"/>
+<line x1="878.66" y1="468.00" x2="878.66" y2="476.00" stroke="#2877B5" stroke-width="1.4"/>
+<circle cx="849.20" cy="472.00" r="5.2" fill="#FFFFFF" stroke="#2877B5" stroke-width="2"/>
+<text x="1021.00" y="472.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">-0.251</text>
+<text x="1078.00" y="472.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.6472</text>
+<text x="1136.00" y="472.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.926</text>
+<line x1="628.00" y1="561.00" x2="1172.00" y2="561.00" stroke="#E7EBEE" stroke-width="1"/>
+<text x="684.50" y="532.00" text-anchor="middle" dominant-baseline="middle" style="font-size:15px;font-weight:700;fill:#20272E">17βHSD3</text>
+<line x1="826.46" y1="532.00" x2="881.41" y2="532.00" stroke="#2877B5" stroke-width="3.2"/>
+<line x1="826.46" y1="528.00" x2="826.46" y2="536.00" stroke="#2877B5" stroke-width="1.4"/>
+<line x1="881.41" y1="528.00" x2="881.41" y2="536.00" stroke="#2877B5" stroke-width="1.4"/>
+<circle cx="853.94" cy="532.00" r="5.2" fill="#FFFFFF" stroke="#2877B5" stroke-width="2"/>
+<text x="1021.00" y="532.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">-0.165</text>
+<text x="1078.00" y="532.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.7467</text>
+<text x="1136.00" y="532.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.941</text>
+<text x="684.50" y="592.00" text-anchor="middle" dominant-baseline="middle" style="font-size:15px;font-weight:700;fill:#20272E">17βHSD14</text>
+<line x1="839.70" y1="592.00" x2="881.09" y2="592.00" stroke="#2877B5" stroke-width="3.2"/>
+<line x1="839.70" y1="588.00" x2="839.70" y2="596.00" stroke="#2877B5" stroke-width="1.4"/>
+<line x1="881.09" y1="588.00" x2="881.09" y2="596.00" stroke="#2877B5" stroke-width="1.4"/>
+<circle cx="860.39" cy="592.00" r="5.2" fill="#FFFFFF" stroke="#2877B5" stroke-width="2"/>
+<text x="1021.00" y="592.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">-0.047</text>
+<text x="1078.00" y="592.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.9018</text>
+<text x="1136.00" y="592.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.985</text>
+<text x="808.00" y="670.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#2877B5">← Higher in males</text>
+<text x="918.00" y="670.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#E85D2A">Higher in females →</text>
+<text x="863.00" y="700.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#64717B">Scaled β (standardized coefficient)</text>
+<rect x="1202" y="137" width="568" height="619" rx="10" fill="#FFFFFF" stroke="#D6DEE3" stroke-width="1.4"/>
+<text x="1486.00" y="163.00" text-anchor="middle" dominant-baseline="middle" style="font-size:20px;font-weight:700;fill:#20272E">CMD</text>
+<text x="1486.00" y="190.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#64717B">N=25  ·  Men 3 (12.0%)  ·  Women 22 (88.0%)</text>
+<text x="1270.50" y="222.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:700;fill:#64717B">PROTEIN</text>
+<text x="1607.00" y="222.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:700;fill:#64717B">scaled β</text>
+<text x="1664.00" y="222.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:700;fill:#64717B">p</text>
+<text x="1722.00" y="222.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:700;fill:#64717B">FDR q</text>
+<rect x="1339" y="244" width="110.0" height="382" rx="0" fill="#F0F6FB" stroke="none" stroke-width="1"/>
+<rect x="1449.0" y="244" width="110.0" height="382" rx="0" fill="#FDF3EF" stroke="none" stroke-width="1"/>
+<line x1="1339.00" y1="244.00" x2="1339.00" y2="626.00" stroke="#DDE3E7" stroke-width="1"/>
+<text x="1339.00" y="647.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#64717B">-2</text>
+<line x1="1394.00" y1="244.00" x2="1394.00" y2="626.00" stroke="#DDE3E7" stroke-width="1"/>
+<text x="1394.00" y="647.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#64717B">-1</text>
+<line x1="1449.00" y1="244.00" x2="1449.00" y2="626.00" stroke="#9AA5AD" stroke-width="1.6"/>
+<text x="1449.00" y="647.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#64717B">0</text>
+<line x1="1504.00" y1="244.00" x2="1504.00" y2="626.00" stroke="#DDE3E7" stroke-width="1"/>
+<text x="1504.00" y="647.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#64717B">+1</text>
+<line x1="1559.00" y1="244.00" x2="1559.00" y2="626.00" stroke="#DDE3E7" stroke-width="1"/>
+<text x="1559.00" y="647.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#64717B">+2</text>
+<line x1="1214.00" y1="321.00" x2="1758.00" y2="321.00" stroke="#E7EBEE" stroke-width="1"/>
+<text x="1270.50" y="292.00" text-anchor="middle" dominant-baseline="middle" style="font-size:15px;font-weight:700;fill:#20272E">ERα</text>
+<line x1="1437.34" y1="292.00" x2="1509.99" y2="292.00" stroke="#E85D2A" stroke-width="3.2"/>
+<line x1="1437.34" y1="288.00" x2="1437.34" y2="296.00" stroke="#E85D2A" stroke-width="1.4"/>
+<line x1="1509.99" y1="288.00" x2="1509.99" y2="296.00" stroke="#E85D2A" stroke-width="1.4"/>
+<circle cx="1473.66" cy="292.00" r="5.2" fill="#FFFFFF" stroke="#E85D2A" stroke-width="2"/>
+<text x="1607.00" y="292.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">+0.448</text>
+<text x="1664.00" y="292.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.5068</text>
+<text x="1722.00" y="292.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.994</text>
+<line x1="1214.00" y1="381.00" x2="1758.00" y2="381.00" stroke="#E7EBEE" stroke-width="1"/>
+<text x="1270.50" y="352.00" text-anchor="middle" dominant-baseline="middle" style="font-size:15px;font-weight:700;fill:#20272E">SHBG</text>
+<line x1="1465.89" y1="352.00" x2="1545.11" y2="352.00" stroke="#E85D2A" stroke-width="3.2"/>
+<line x1="1465.89" y1="348.00" x2="1465.89" y2="356.00" stroke="#E85D2A" stroke-width="1.4"/>
+<line x1="1545.11" y1="348.00" x2="1545.11" y2="356.00" stroke="#E85D2A" stroke-width="1.4"/>
+<circle cx="1505.50" cy="352.00" r="5.2" fill="#FFFFFF" stroke="#E85D2A" stroke-width="2"/>
+<text x="1607.00" y="352.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">+1.027</text>
+<text x="1664.00" y="352.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.173</text>
+<text x="1722.00" y="352.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.994</text>
+<line x1="1214.00" y1="441.00" x2="1758.00" y2="441.00" stroke="#E7EBEE" stroke-width="1"/>
+<text x="1270.50" y="412.00" text-anchor="middle" dominant-baseline="middle" style="font-size:15px;font-weight:700;fill:#20272E">COMT</text>
+<line x1="1362.83" y1="412.00" x2="1440.64" y2="412.00" stroke="#2877B5" stroke-width="3.2"/>
+<line x1="1362.83" y1="408.00" x2="1362.83" y2="416.00" stroke="#2877B5" stroke-width="1.4"/>
+<line x1="1440.64" y1="408.00" x2="1440.64" y2="416.00" stroke="#2877B5" stroke-width="1.4"/>
+<circle cx="1401.73" cy="412.00" r="5.2" fill="#FFFFFF" stroke="#2877B5" stroke-width="2"/>
+<text x="1607.00" y="412.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">-0.859</text>
+<text x="1664.00" y="412.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.242</text>
+<text x="1722.00" y="412.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.994</text>
+<line x1="1214.00" y1="501.00" x2="1758.00" y2="501.00" stroke="#E7EBEE" stroke-width="1"/>
+<text x="1270.50" y="472.00" text-anchor="middle" dominant-baseline="middle" style="font-size:15px;font-weight:700;fill:#20272E">SULT1A1</text>
+<line x1="1367.13" y1="472.00" x2="1435.91" y2="472.00" stroke="#2877B5" stroke-width="3.2"/>
+<line x1="1367.13" y1="468.00" x2="1367.13" y2="476.00" stroke="#2877B5" stroke-width="1.4"/>
+<line x1="1435.91" y1="468.00" x2="1435.91" y2="476.00" stroke="#2877B5" stroke-width="1.4"/>
+<circle cx="1401.52" cy="472.00" r="5.2" fill="#FFFFFF" stroke="#2877B5" stroke-width="2"/>
+<text x="1607.00" y="472.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">-0.863</text>
+<text x="1664.00" y="472.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.1864</text>
+<text x="1722.00" y="472.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.994</text>
+<line x1="1214.00" y1="561.00" x2="1758.00" y2="561.00" stroke="#E7EBEE" stroke-width="1"/>
+<text x="1270.50" y="532.00" text-anchor="middle" dominant-baseline="middle" style="font-size:15px;font-weight:700;fill:#20272E">17βHSD3</text>
+<line x1="1425.73" y1="532.00" x2="1504.89" y2="532.00" stroke="#E85D2A" stroke-width="3.2"/>
+<line x1="1425.73" y1="528.00" x2="1425.73" y2="536.00" stroke="#E85D2A" stroke-width="1.4"/>
+<line x1="1504.89" y1="528.00" x2="1504.89" y2="536.00" stroke="#E85D2A" stroke-width="1.4"/>
+<circle cx="1465.31" cy="532.00" r="5.2" fill="#FFFFFF" stroke="#E85D2A" stroke-width="2"/>
+<text x="1607.00" y="532.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">+0.296</text>
+<text x="1664.00" y="532.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.6858</text>
+<text x="1722.00" y="532.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.994</text>
+<text x="1270.50" y="592.00" text-anchor="middle" dominant-baseline="middle" style="font-size:15px;font-weight:700;fill:#20272E">17βHSD14</text>
+<line x1="1404.48" y1="592.00" x2="1474.50" y2="592.00" stroke="#2877B5" stroke-width="3.2"/>
+<line x1="1404.48" y1="588.00" x2="1404.48" y2="596.00" stroke="#2877B5" stroke-width="1.4"/>
+<line x1="1474.50" y1="588.00" x2="1474.50" y2="596.00" stroke="#2877B5" stroke-width="1.4"/>
+<circle cx="1439.49" cy="592.00" r="5.2" fill="#FFFFFF" stroke="#2877B5" stroke-width="2"/>
+<text x="1607.00" y="592.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">-0.173</text>
+<text x="1664.00" y="592.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.7894</text>
+<text x="1722.00" y="592.00" text-anchor="middle" dominant-baseline="middle" style="font-size:11px;font-weight:400;fill:#20272E">0.994</text>
+<text x="1394.00" y="670.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#2877B5">← Higher in males</text>
+<text x="1504.00" y="670.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#E85D2A">Higher in females →</text>
+<text x="1449.00" y="700.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#64717B">Scaled β (standardized coefficient)</text>
+<circle cx="700.00" cy="786.00" r="5.5" fill="#E85D2A" stroke="#E85D2A" stroke-width="1.5"/>
+<text x="714.00" y="786.00" text-anchor="start" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#20272E">Higher in females</text>
+<circle cx="820.00" cy="786.00" r="5.5" fill="#2877B5" stroke="#2877B5" stroke-width="1.5"/>
+<text x="834.00" y="786.00" text-anchor="start" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#20272E">Higher in males</text>
+<circle cx="930.00" cy="786.00" r="5.5" fill="#FFFFFF" stroke="#64717B" stroke-width="1.5"/>
+<text x="944.00" y="786.00" text-anchor="start" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#20272E">p ≥ 0.05</text>
+<circle cx="1000.00" cy="786.00" r="5.5" fill="#E85D2A" stroke="#E85D2A" stroke-width="1.5"/>
+<text x="1014.00" y="786.00" text-anchor="start" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#20272E">p &lt; 0.05 (nominal)</text>
+<text x="900.00" y="824.00" text-anchor="middle" dominant-baseline="middle" style="font-size:13px;font-weight:400;fill:#20272E">Dots show scaled β; horizontal bars show ±1 scaled standard error (SE).  * indicates unadjusted p &lt; 0.05.</text>
+<text x="900.00" y="850.00" text-anchor="middle" dominant-baseline="middle" style="font-size:13px;font-weight:400;fill:#20272E">No selected biomarker reached FDR-adjusted q &lt; 0.05. P-values and FDR q-values are displayed for every group.</text>
+<text x="900.00" y="879.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#64717B">Protein labels use commonly used protein abbreviations (e.g., ESR1 gene symbol → ERα protein name).</text>
+<text x="900.00" y="902.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#64717B">Effect estimates and p/q values: mmc6.xlsx, Supplementary Tables 1A–1C. Group sizes: Liu et al., Table 1.</text>
+<text x="900.00" y="925.00" text-anchor="middle" dominant-baseline="middle" style="font-size:10px;font-weight:400;fill:#64717B">All six selected biomarkers are shown in all three groups; no missing values were estimated or imputed.</text>
+</svg>
