@@ -58,7 +58,8 @@ for sheet_name, group_name in GROUPS:
         data[group_name][biomarker] = record
 
 
-W, H = 1800, 980
+W, H = 1800, 900
+OUTPUT_SCALE, FONT_BOOST = 2, 1.18
 PANEL_W, GAP = 568, 18
 PANEL_X = [30, 616, 1202]
 PANEL_TOP, PANEL_BOTTOM = 137, 756
@@ -101,53 +102,55 @@ FONT_BOLD = find_font([
     "/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf",
     "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
 ])
-FONT_SIZES = {"title": 27, "subtitle": 15, "panel": 20, "meta": 11, "head": 11,
-              "symbol": 15, "name": 9, "value": 11, "axis": 10, "note": 13, "source": 10}
+FONT_SIZES = {"title": 30, "subtitle": 17, "panel": 23, "meta": 12, "head": 12,
+              "symbol": 17, "name": 10, "value": 12, "axis": 11,
+              "direction": 9.5, "legend": 9.5, "note": 14}
 fonts = {
-    "title": ImageFont.truetype(FONT_BOLD, FONT_SIZES["title"]),
-    "subtitle": ImageFont.truetype(FONT_REG, FONT_SIZES["subtitle"]),
-    "panel": ImageFont.truetype(FONT_BOLD, FONT_SIZES["panel"]),
-    "meta": ImageFont.truetype(FONT_REG, FONT_SIZES["meta"]),
-    "head": ImageFont.truetype(FONT_BOLD, FONT_SIZES["head"]),
-    "symbol": ImageFont.truetype(FONT_BOLD, FONT_SIZES["symbol"]),
-    "name": ImageFont.truetype(FONT_REG, FONT_SIZES["name"]),
-    "value": ImageFont.truetype(FONT_REG, FONT_SIZES["value"]),
-    "axis": ImageFont.truetype(FONT_REG, FONT_SIZES["axis"]),
-    "note": ImageFont.truetype(FONT_REG, FONT_SIZES["note"]),
-    "source": ImageFont.truetype(FONT_REG, FONT_SIZES["source"]),
+    key: ImageFont.truetype(FONT_BOLD if key in ("title", "panel", "head", "symbol") else FONT_REG,
+                            round(size * OUTPUT_SCALE * FONT_BOOST))
+    for key, size in FONT_SIZES.items()
 }
 
-image = Image.new("RGB", (W, H), "white")
+image = Image.new("RGB", (W * OUTPUT_SCALE, H * OUTPUT_SCALE), "white")
 draw = ImageDraw.Draw(image)
-svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">',
+svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W * OUTPUT_SCALE}" height="{H * OUTPUT_SCALE}" viewBox="0 0 {W * OUTPUT_SCALE} {H * OUTPUT_SCALE}">',
        '<rect width="100%" height="100%" fill="#FFFFFF"/>',
        '<style>text{font-family:Arial,Helvetica,sans-serif;fill:#20272E;font-variant-numeric:tabular-nums}</style>']
 
 
 def rect(x, y, width, height, fill, stroke="none", stroke_width=1, radius=0):
-    draw.rounded_rectangle((x, y, x + width, y + height), radius=radius, fill=fill,
-                           outline=None if stroke == "none" else stroke, width=max(1, round(stroke_width)))
-    svg.append(f'<rect x="{x}" y="{y}" width="{width}" height="{height}" rx="{radius}" fill="{fill}" stroke="{stroke}" stroke-width="{stroke_width}"/>')
+    sx, sy, sw, sh = (v * OUTPUT_SCALE for v in (x, y, width, height))
+    scaled_stroke = stroke_width * OUTPUT_SCALE
+    scaled_radius = radius * OUTPUT_SCALE
+    draw.rounded_rectangle((sx, sy, sx + sw, sy + sh), radius=scaled_radius, fill=fill,
+                           outline=None if stroke == "none" else stroke, width=max(1, round(scaled_stroke)))
+    svg.append(f'<rect x="{sx}" y="{sy}" width="{sw}" height="{sh}" rx="{scaled_radius}" fill="{fill}" stroke="{stroke}" stroke-width="{scaled_stroke}"/>')
 
 
 def line(x1, y1, x2, y2, color, width=1):
-    draw.line((x1, y1, x2, y2), fill=color, width=max(1, round(width)))
-    svg.append(f'<line x1="{x1:.2f}" y1="{y1:.2f}" x2="{x2:.2f}" y2="{y2:.2f}" stroke="{color}" stroke-width="{width}"/>')
+    sx1, sy1, sx2, sy2 = (v * OUTPUT_SCALE for v in (x1, y1, x2, y2))
+    scaled_width = width * OUTPUT_SCALE
+    draw.line((sx1, sy1, sx2, sy2), fill=color, width=max(1, round(scaled_width)))
+    svg.append(f'<line x1="{sx1:.2f}" y1="{sy1:.2f}" x2="{sx2:.2f}" y2="{sy2:.2f}" stroke="{color}" stroke-width="{scaled_width}"/>')
 
 
 def circle(cx, cy, radius, fill, stroke, stroke_width=1.5):
-    draw.ellipse((cx - radius, cy - radius, cx + radius, cy + radius), fill=fill,
-                 outline=stroke, width=max(1, round(stroke_width)))
-    svg.append(f'<circle cx="{cx:.2f}" cy="{cy:.2f}" r="{radius}" fill="{fill}" stroke="{stroke}" stroke-width="{stroke_width}"/>')
+    scx, scy, sr = (v * OUTPUT_SCALE for v in (cx, cy, radius))
+    scaled_width = stroke_width * OUTPUT_SCALE
+    draw.ellipse((scx - sr, scy - sr, scx + sr, scy + sr), fill=fill,
+                 outline=stroke, width=max(1, round(scaled_width)))
+    svg.append(f'<circle cx="{scx:.2f}" cy="{scy:.2f}" r="{sr}" fill="{fill}" stroke="{stroke}" stroke-width="{scaled_width}"/>')
 
 
 def text(x, y, content, font_key="value", color=None, anchor="mm"):
     color = color or COLORS["ink"]
     font = fonts[font_key]
-    draw.text((x, y), content, font=font, fill=color, anchor=anchor)
+    sx, sy = x * OUTPUT_SCALE, y * OUTPUT_SCALE
+    draw.text((sx, sy), content, font=font, fill=color, anchor=anchor)
     escaped = html.escape(content)
     text_anchor = {"mm": "middle", "lm": "start", "rm": "end"}[anchor]
-    svg.append(f'<text x="{x:.2f}" y="{y:.2f}" text-anchor="{text_anchor}" dominant-baseline="middle" style="font-size:{FONT_SIZES[font_key]}px;font-weight:{700 if font_key in ("title", "panel", "head", "symbol") else 400};fill:{color}">{escaped}</text>')
+    scaled_size = FONT_SIZES[font_key] * OUTPUT_SCALE * FONT_BOOST
+    svg.append(f'<text x="{sx:.2f}" y="{sy:.2f}" text-anchor="{text_anchor}" dominant-baseline="middle" style="font-size:{scaled_size}px;font-weight:{700 if font_key in ("title", "panel", "head", "symbol") else 400};fill:{color}">{escaped}</text>')
 
 
 def fmt(value, digits=3):
@@ -176,9 +179,9 @@ for (_, group_name), x0 in zip(GROUPS, PANEL_X):
     text(x0 + PANEL_W / 2, 190, count_text, "meta", COLORS["muted"])
 
     text(x0 + PLOT_LEFT_OFFSET / 2, 222, "PROTEIN", "head", COLORS["muted"])
-    text(x0 + 405, 222, "scaled β", "head", COLORS["muted"])
+    text(x0 + 396, 222, "scaled β", "head", COLORS["muted"])
     text(x0 + 462, 222, "p", "head", COLORS["muted"])
-    text(x0 + 520, 222, "FDR q", "head", COLORS["muted"])
+    text(x0 + 528, 222, "FDR q", "head", COLORS["muted"])
 
     plot_left = x0 + PLOT_LEFT_OFFSET
     plot_right = plot_left + PLOT_WIDTH
@@ -228,32 +231,28 @@ for (_, group_name), x0 in zip(GROUPS, PANEL_X):
         line(hi_x, y - 4, hi_x, y + 4, color, 1.4)
         circle(point_x, y, 5.2, fill, color, 2)
 
-        text(x0 + 405, y, fmt(beta), "value")
+        text(x0 + 396, y, fmt(beta), "value")
         text(x0 + 462, y, fmt_p(pvalue) + ("*" if pvalue < 0.05 else ""), "value")
-        text(x0 + 520, y, fmt_q(qvalue), "value")
+        text(x0 + 528, y, fmt_q(qvalue), "value")
 
-    text(plot_left + PLOT_WIDTH / 4, 670, "← Higher in males", "axis", COLORS["male"])
-    text(plot_left + 3 * PLOT_WIDTH / 4, 670, "Higher in females →", "axis", COLORS["female"])
+    text(plot_left + PLOT_WIDTH / 4, 670, "← Higher in males", "direction", COLORS["male"])
+    text(plot_left + 3 * PLOT_WIDTH / 4, 670, "Higher in females →", "direction", COLORS["female"])
     text(plot_left + PLOT_WIDTH / 2, 700, "Scaled β (standardized coefficient)", "axis", COLORS["muted"])
 
 # Compact legend and transparent statistical notes.
-circle(700, 786, 5.5, COLORS["female"], COLORS["female"], 1.5)
-text(714, 786, "Higher in females", "axis", COLORS["ink"], "lm")
-circle(820, 786, 5.5, COLORS["male"], COLORS["male"], 1.5)
-text(834, 786, "Higher in males", "axis", COLORS["ink"], "lm")
-circle(930, 786, 5.5, COLORS["white"], COLORS["muted"], 1.5)
-text(944, 786, "p ≥ 0.05", "axis", COLORS["ink"], "lm")
-circle(1000, 786, 5.5, COLORS["female"], COLORS["female"], 1.5)
-text(1014, 786, "p < 0.05 (nominal)", "axis", COLORS["ink"], "lm")
+circle(670, 786, 5.5, COLORS["female"], COLORS["female"], 1.5)
+text(684, 786, "Higher in females", "legend", COLORS["ink"], "lm")
+circle(810, 786, 5.5, COLORS["male"], COLORS["male"], 1.5)
+text(824, 786, "Higher in males", "legend", COLORS["ink"], "lm")
+circle(925, 786, 5.5, COLORS["white"], COLORS["muted"], 1.5)
+text(939, 786, "p ≥ 0.05", "legend", COLORS["ink"], "lm")
+circle(1004, 786, 5.5, COLORS["female"], COLORS["female"], 1.5)
+text(1018, 786, "p < 0.05 (nominal)", "legend", COLORS["ink"], "lm")
 
 text(W / 2, 824, "Dots show scaled β; horizontal bars show ±1 scaled standard error (SE).  * indicates unadjusted p < 0.05.", "note", COLORS["ink"])
 text(W / 2, 850, "No selected biomarker reached FDR-adjusted q < 0.05. P-values and FDR q-values are displayed for every group.", "note", COLORS["ink"])
-text(W / 2, 879, "Protein labels use commonly used protein abbreviations (e.g., ESR1 gene symbol → ERα protein name).", "source", COLORS["muted"])
-text(W / 2, 902, "Effect estimates and p/q values: mmc6.xlsx, Supplementary Tables 1A–1C. Group sizes: Liu et al., Table 1.", "source", COLORS["muted"])
-text(W / 2, 925, "All six selected biomarkers are shown in all three groups; no missing values were estimated or imputed.", "source", COLORS["muted"])
-
 svg.append("</svg>")
 SVG_OUTPUT.write_text("\n".join(svg), encoding="utf-8")
-image.save(PNG_OUTPUT, dpi=(300, 300), optimize=True)
+image.save(PNG_OUTPUT, dpi=(600, 600), optimize=True)
 print(SVG_OUTPUT)
 print(PNG_OUTPUT)

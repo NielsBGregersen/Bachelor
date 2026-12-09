@@ -23,7 +23,7 @@ python plot_estrogen_candidates.py
 
 The script writes:
 
-- `estrogen_candidate_sex_comparison.png` — high-resolution raster figure
+- `estrogen_candidate_sex_comparison.png` — high-resolution raster figure (3600 × 1800 pixels, 600 dpi)
 - `estrogen_candidate_sex_comparison.svg` — editable vector figure
 
 ## How the plotted values are produced
