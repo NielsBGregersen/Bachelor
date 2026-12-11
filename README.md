@@ -23,8 +23,13 @@ python plot_estrogen_candidates.py
 
 The script writes:
 
-- `estrogen_candidate_sex_comparison.png` — high-resolution raster figure (3600 × 1800 pixels, 600 dpi)
+- `estrogen_candidate_sex_comparison.png` — high-resolution raster figure (3600 × 1480 pixels, 600 dpi)
 - `estrogen_candidate_sex_comparison.svg` — editable vector figure
+- `figure_caption.txt` — suggested caption to place below the figure in the thesis
+
+## Suggested figure caption
+
+The caption has been moved out of the graphic. Use the text in `figure_caption.txt` below the figure in the thesis.
 
 ## How the plotted values are produced
 

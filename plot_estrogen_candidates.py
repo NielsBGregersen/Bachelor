@@ -58,8 +58,9 @@ for sheet_name, group_name in GROUPS:
         data[group_name][biomarker] = record
 
 
-W, H = 1800, 900
+W, H = 1800, 740
 OUTPUT_SCALE, FONT_BOOST = 2, 1.18
+Y_OFFSET = 95
 PANEL_W, GAP = 568, 18
 PANEL_X = [30, 616, 1202]
 PANEL_TOP, PANEL_BOTTOM = 137, 756
@@ -119,7 +120,7 @@ svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W * OUTPUT_SCALE}" heig
 
 
 def rect(x, y, width, height, fill, stroke="none", stroke_width=1, radius=0):
-    sx, sy, sw, sh = (v * OUTPUT_SCALE for v in (x, y, width, height))
+    sx, sy, sw, sh = x * OUTPUT_SCALE, (y - Y_OFFSET) * OUTPUT_SCALE, width * OUTPUT_SCALE, height * OUTPUT_SCALE
     scaled_stroke = stroke_width * OUTPUT_SCALE
     scaled_radius = radius * OUTPUT_SCALE
     draw.rounded_rectangle((sx, sy, sx + sw, sy + sh), radius=scaled_radius, fill=fill,
@@ -128,14 +129,15 @@ def rect(x, y, width, height, fill, stroke="none", stroke_width=1, radius=0):
 
 
 def line(x1, y1, x2, y2, color, width=1):
-    sx1, sy1, sx2, sy2 = (v * OUTPUT_SCALE for v in (x1, y1, x2, y2))
+    sx1, sy1 = x1 * OUTPUT_SCALE, (y1 - Y_OFFSET) * OUTPUT_SCALE
+    sx2, sy2 = x2 * OUTPUT_SCALE, (y2 - Y_OFFSET) * OUTPUT_SCALE
     scaled_width = width * OUTPUT_SCALE
     draw.line((sx1, sy1, sx2, sy2), fill=color, width=max(1, round(scaled_width)))
     svg.append(f'<line x1="{sx1:.2f}" y1="{sy1:.2f}" x2="{sx2:.2f}" y2="{sy2:.2f}" stroke="{color}" stroke-width="{scaled_width}"/>')
 
 
 def circle(cx, cy, radius, fill, stroke, stroke_width=1.5):
-    scx, scy, sr = (v * OUTPUT_SCALE for v in (cx, cy, radius))
+    scx, scy, sr = cx * OUTPUT_SCALE, (cy - Y_OFFSET) * OUTPUT_SCALE, radius * OUTPUT_SCALE
     scaled_width = stroke_width * OUTPUT_SCALE
     draw.ellipse((scx - sr, scy - sr, scx + sr, scy + sr), fill=fill,
                  outline=stroke, width=max(1, round(scaled_width)))
@@ -145,7 +147,7 @@ def circle(cx, cy, radius, fill, stroke, stroke_width=1.5):
 def text(x, y, content, font_key="value", color=None, anchor="mm"):
     color = color or COLORS["ink"]
     font = fonts[font_key]
-    sx, sy = x * OUTPUT_SCALE, y * OUTPUT_SCALE
+    sx, sy = x * OUTPUT_SCALE, (y - Y_OFFSET) * OUTPUT_SCALE
     draw.text((sx, sy), content, font=font, fill=color, anchor=anchor)
     escaped = html.escape(content)
     text_anchor = {"mm": "middle", "lm": "start", "rm": "end"}[anchor]
@@ -164,10 +166,6 @@ def fmt_p(value):
 def fmt_q(value):
     return f"{value:.3g}"
 
-
-text(W / 2, 35, "Sex differences in estrogen-related plasma biomarkers", "title")
-text(W / 2, 66, "Control, coronary artery disease (CAD) and coronary microvascular dysfunction (CMD)", "subtitle", COLORS["muted"])
-text(W / 2, 96, "Positive scaled β = higher circulating protein abundance in females; negative scaled β = higher abundance in males", "subtitle", COLORS["muted"])
 
 for (_, group_name), x0 in zip(GROUPS, PANEL_X):
     rect(x0, PANEL_TOP, PANEL_W, PANEL_BOTTOM - PANEL_TOP, COLORS["panel"], COLORS["border"], 1.4, 10)
@@ -239,7 +237,7 @@ for (_, group_name), x0 in zip(GROUPS, PANEL_X):
     text(plot_left + 3 * PLOT_WIDTH / 4, 670, "Higher in females →", "direction", COLORS["female"])
     text(plot_left + PLOT_WIDTH / 2, 700, "Scaled β (standardized coefficient)", "axis", COLORS["muted"])
 
-# Compact legend and transparent statistical notes.
+# Compact legend.
 circle(670, 786, 5.5, COLORS["female"], COLORS["female"], 1.5)
 text(684, 786, "Higher in females", "legend", COLORS["ink"], "lm")
 circle(810, 786, 5.5, COLORS["male"], COLORS["male"], 1.5)
@@ -249,8 +247,6 @@ text(939, 786, "p ≥ 0.05", "legend", COLORS["ink"], "lm")
 circle(1004, 786, 5.5, COLORS["female"], COLORS["female"], 1.5)
 text(1018, 786, "p < 0.05 (nominal)", "legend", COLORS["ink"], "lm")
 
-text(W / 2, 824, "Dots show scaled β; horizontal bars show ±1 scaled standard error (SE).  * indicates unadjusted p < 0.05.", "note", COLORS["ink"])
-text(W / 2, 850, "No selected biomarker reached FDR-adjusted q < 0.05. P-values and FDR q-values are displayed for every group.", "note", COLORS["ink"])
 svg.append("</svg>")
 SVG_OUTPUT.write_text("\n".join(svg), encoding="utf-8")
 image.save(PNG_OUTPUT, dpi=(600, 600), optimize=True)
